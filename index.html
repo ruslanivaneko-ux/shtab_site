@@ -1,0 +1,23 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Барбершоп «ШТАБ»</title>
+<meta name="claude:search" content="Сайт барбершопа «ШТАБ» на Шевченко, 96: услуги и цены, мастера, фото интерьера и составление заявки на запись. Чёрно-белый дизайн с вращающимся barber pole.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<nav><b>ШТАБ</b><button id="burger" aria-expanded="false">Меню</button><div><a href="#about">О нас</a><a href="#services">Услуги</a><a href="#team">Мастера</a><a href="#gallery">Галерея</a><a href="#contacts">Контакты</a><a href="#book"><u>Запись</u></a></div></nav>
+<header class="hero"><canvas id="pole" role="img" aria-label="Вращающийся barber pole"></canvas><h1>ШТАБ</h1><p>Свои люди. Чёткие линии.</p><a class="btn" href="#book">Записаться</a></header>
+<main>
+<section class="w two" id="about"><div><h2>Свой штаб</h2><p class="lead">Тёмное дерево, карта мира во всю стену, настольный футбол и кофе. Приходите стричься и остаётесь на разговор.</p></div><div class="ph tall"><img decoding="async" alt="Ножницы, машинка и бритвы под табличкой ШТАБ" src="tools.webp" width="720" height="479"></div></section>
+<section class="w" id="services" style="padding-top:0"><h2>Услуги</h2><ul class="price"></ul></section>
+<section id="team"><h2>Мастера</h2><div class="team">
+<figure><div class="ph"><img decoding="async" alt="Анастасия" src="anastasia.webp" width="309" height="386"></div><h3>Анастасия</h3><p>Старший барбер<br>★ 5.0, оценок: 56. Услуг: 31</p></figure>
+<figure><div class="ph"><img decoding="async" alt="Сергей" src="sergey.webp" width="431" height="538"></div><h3>Сергей</h3><p>Старший барбер<br>★ 5.0, оценок: 33. Услуг: 36</p></figure>
+<figure><div class="ph"><img decoding="async" alt="Анна" src="anna.webp" width="309" height="386"></div><h3>Анна</h3><p>Топ-барбер<br>★ 5.0, оценок: 19. Услуг: 36</p></figure></div></section>
+<section class="w" id="gallery"><h2>Внутри</h2><div class="gal"><div class="ph"><img decoding="async" alt="Зал с картой мира и настольным футболом" src="hall.webp" width="573" height="900"></div><div class="ph"><img decoding="async" alt="Кофейный уголок" src="bar.webp" width="614" height="900"></div><div class="ph"><img decoding="async" alt="Деревянная карта мира" src="map.webp" width="720" height="460"></div><div class="ph"><img decoding="async" alt="Чашка кофе" src="coffee.webp" width="615" height="900"></div><div class="ph"><img decoding="async" alt="Декор на деревянной стене" src="skull.webp" width="615" height="900"></div><div class="ph"><img decoding="async" alt="Буфет и стойка" src="shelf.webp" width="720" height="392"></div></div></section>
+<section id="contacts"><h2>Адрес</h2><p class="o addr">Шевченко, 96</p><p>Барбершоп «ШТАБ»</p></section>
+<section class="w" id="book"><h2>Запись</h2>
+<form><label>Услуга<select id="srv"></select></label><label>Мастер<select id="m"><option>Любой мастер<option>Анастасия<option>Сергей<option>Анна</select></label><label>Дата<input type="date" id="d" required></label><label>Время<input type="time" id="t" required></label><button class="btn">Составить заявку</button><p id="out" role="status"></p></form></section>
+</main><footer>ШТАБ, Шевченко, 96</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script></body></html>
