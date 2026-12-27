@@ -16,10 +16,8 @@ if(!calm)(function f(t){if(on){mat.uniforms.T.value=(t||0)*.00018;r.render(sc,ca
 if(window.gsap&&window.ScrollTrigger&&!calm){gsap.registerPlugin(ScrollTrigger);gsap.config({force3D:true});ScrollTrigger.config({ignoreMobileResize:true});
 const on=(t,from,d=0)=>gsap.from(t,{...from,delay:d,duration:1.1,ease:'power3.out',clearProps:'transform,opacity,visibility',scrollTrigger:{trigger:t,start:'top 95%',once:true}});
 gsap.from('h1,.hero p,.hero .btn',{y:40,autoAlpha:0,duration:1.4,stagger:.15,ease:'expo.out',clearProps:'transform'});
-// фото прилетают по дуге, как чашки в присланном файле
-gsap.utils.toArray('.ph').forEach((e,i)=>{const d=i%2?1:-1;gsap.timeline({scrollTrigger:{trigger:e,start:'top 92%',once:true},delay:(i%2)*.1})
-.from(e,{xPercent:d*85,duration:1.2,ease:'sine.out'},0).from(e,{yPercent:-45,duration:1.2,ease:'sine.in'},0)
-.from(e,{rotation:d*40,scale:.45,autoAlpha:0,duration:1.2,ease:'power2.out'},0)});
+// фото «Внутри» выезжают по очереди слева и справа, как услуги
+gsap.utils.toArray('.gal .ph').forEach((e,i)=>on(e,{x:i%2?60:-60,autoAlpha:0}));
 gsap.utils.toArray('h2,.addr').forEach(e=>on(e,{x:-40,autoAlpha:0}));
 gsap.utils.toArray('.price li').forEach((e,i)=>on(e,{x:i%2?60:-60,autoAlpha:0}));
 gsap.utils.toArray('.lead,form>*').forEach(e=>on(e,{y:20,autoAlpha:0}));
