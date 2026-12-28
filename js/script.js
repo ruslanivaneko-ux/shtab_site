@@ -1,3 +1,5 @@
+// высота первого экрана не меняется, когда браузер прячет панели при прокрутке
+const hero=document.querySelector('.hero');let heroW=0;const lockHero=()=>{if(innerWidth===heroW)return;heroW=innerWidth;hero.style.height='';hero.style.height=hero.offsetHeight+'px'};lockHero();addEventListener('resize',lockHero);
 
 const S=[["Стрижка мужская (короткая)","1 100","45 мин"],["Стрижка + моделирование боро…","1 800","1 час"],["Стрижка детская (до 10 лет)","1 000","30 мин"],["Моделирование бороды","800","30 мин"],["Стрижка машинкой (одной или…","1 300","50 мин"]];
 const $=s=>document.querySelector(s);
